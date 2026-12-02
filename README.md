@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Money Track — Django
 
 La conversión mantiene la organización `backend/` y `client/src/`, y conserva el CSS original. Django utiliza SQLite y crea la base de datos al iniciar.
@@ -46,3 +47,6 @@ En modo local, Django usa el backend de consola: imprime el correo con el códig
 El panel consulta la tasa de referencia diaria en el endpoint `https://api.frankfurter.dev/v2/rate/USD/COP`. Es una referencia estadística, no una oferta de cambio. La aplicación necesita conexión a Internet para cargarla. [Documentación oficial de Frankfurter](https://frankfurter.dev/).
 
 El servidor integrado de Django es para demostración local; no publiques esta configuración directamente en Internet.
+=======
+# Sustentacion
+>>>>>>> d79507c4887894c289209a65e40648375f9c146b
